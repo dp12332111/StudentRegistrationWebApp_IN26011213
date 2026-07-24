@@ -1,0 +1,49 @@
+@model ApplicationUser
+@{
+    ViewData["Title"] = "My Profile";
+    var course = ViewBag.EnrolledCourse as Course;
+}
+
+<h2>My Profile</h2>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">Full Name</dt>
+            <dd class="col-sm-8">@Model.FullName</dd>
+
+            <dt class="col-sm-4">Email</dt>
+            <dd class="col-sm-8">@Model.Email</dd>
+
+            <dt class="col-sm-4">Phone</dt>
+            <dd class="col-sm-8">@(string.IsNullOrEmpty(Model.PhoneNumber) ? "-" : Model.PhoneNumber)</dd>
+
+            <dt class="col-sm-4">Date of Birth</dt>
+            <dd class="col-sm-8">@(Model.DateOfBirth.HasValue ? Model.DateOfBirth.Value.ToString("dd MMM yyyy") : "-")</dd>
+
+            <dt class="col-sm-4">Address</dt>
+            <dd class="col-sm-8">@(string.IsNullOrEmpty(Model.Address) ? "-" : Model.Address)</dd>
+        </dl>
+
+        <a asp-action="Edit" class="btn btn-primary">Edit Personal Details</a>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Enrolled Course</div>
+            <div class="card-body">
+                @if (course != null)
+                {
+                    <h5 class="card-title">@course.Code - @course.Title</h5>
+                    <p class="card-text">Instructor: @course.Instructor<br />Credits: @course.Credits</p>
+                }
+                else
+                {
+                    <p class="card-text text-muted">You have not registered for a course yet.</p>
+                    <a asp-controller="Enrollments" asp-action="Index" class="btn btn-success btn-sm">Register for a Course</a>
+                }
+            </div>
+        </div>
+    </div>
+</div>

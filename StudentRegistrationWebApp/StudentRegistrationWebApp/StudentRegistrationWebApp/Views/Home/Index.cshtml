@@ -1,0 +1,39 @@
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<ApplicationUser> SignInManager
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="p-4 mb-4 bg-light rounded-3 border">
+    <h1 class="display-6">Welcome to the Student Registration Web App</h1>
+
+    @if (SignInManager.IsSignedIn(User))
+    {
+        <p class="lead">
+            Hello, <strong>@User.Identity?.Name</strong> — you are logged in as
+            @if (User.IsInRole("Administrator"))
+            {
+                <span class="badge bg-primary">Administrator</span>
+            }
+            else if (User.IsInRole("Student"))
+            {
+                <span class="badge bg-success">Student</span>
+            }
+        </p>
+
+        @if (User.IsInRole("Administrator"))
+        {
+            <p>Use the <strong>Courses</strong> menu to manage courses and the <strong>Students</strong> menu to view registered students.</p>
+        }
+        else if (User.IsInRole("Student"))
+        {
+            <p>Browse <strong>Courses</strong>, use <strong>Register for Course</strong> to enroll, and update <strong>My Profile</strong>.</p>
+        }
+    }
+    else
+    {
+        <p class="lead">Browse the available courses below, or register / login to enroll.</p>
+        <a class="btn btn-primary" asp-controller="Courses" asp-action="Index">View Courses</a>
+        <a class="btn btn-outline-secondary" asp-controller="Account" asp-action="Register">Register</a>
+    }
+</div>

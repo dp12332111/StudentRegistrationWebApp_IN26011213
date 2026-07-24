@@ -1,0 +1,36 @@
+@model IEnumerable<StudentRegistrationWebApp.Controllers.StudentListItem>
+@{
+    ViewData["Title"] = "Registered Students";
+}
+
+<h2>Registered Students</h2>
+<hr />
+
+@if (!Model.Any())
+{
+    <p class="text-muted">No students have registered yet.</p>
+}
+else
+{
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Full Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Enrolled Course</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var s in Model)
+            {
+                <tr>
+                    <td>@s.FullName</td>
+                    <td>@s.Email</td>
+                    <td>@(string.IsNullOrEmpty(s.PhoneNumber) ? "-" : s.PhoneNumber)</td>
+                    <td>@(string.IsNullOrEmpty(s.EnrolledCourse) ? "Not enrolled" : s.EnrolledCourse)</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

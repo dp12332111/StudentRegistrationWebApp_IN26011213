@@ -1,0 +1,14 @@
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\bin\Debug\net10.0\StudentRegistrationWebApp.exe
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\bin\Debug\net10.0\StudentRegistrationWebApp.deps.json
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\bin\Debug\net10.0\StudentRegistrationWebApp.runtimeconfig.json
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\bin\Debug\net10.0\StudentRegistrationWebApp.dll
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\bin\Debug\net10.0\StudentRegistrationWebApp.pdb
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.AssemblyInfoInputs.cache
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.AssemblyInfo.cs
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.csproj.CoreCompileInputs.cache
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.dll
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\refint\StudentRegistrationWebApp.dll
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.pdb
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\StudentRegistrationWebApp.genruntimeconfig.cache
+C:\Users\Dp123\source\repos\StudentRegistrationWebApp\StudentRegistrationWebApp\obj\Debug\net10.0\ref\StudentRegistrationWebApp.dll
